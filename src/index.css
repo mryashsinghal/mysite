@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-brand-dark text-brand-text;
+    font-family: 'Inter', sans-serif; /* Recommended in blueprint, but requires Google Font import */
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold text-white;
+  }
+  h2 {
+    @apply text-3xl mb-8 text-center;
+  }
+}
+
+@layer components {
+ .btn {
+    @apply px-6 py-3 rounded-md font-medium transition-all duration-300;
+  }
+ .btn-primary {
+    @apply bg-brand-accent text-white hover:bg-brand-accent-hover;
+  }
+ .btn-secondary {
+    @apply bg-brand-light-dark text-brand-text hover:bg-gray-700;
+  }
+}
